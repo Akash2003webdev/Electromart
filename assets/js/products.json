@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p1",
+    "name": "Galaxy X5 Smartphone",
+    "price": 74999,
+    "img": "phone1"
+  },
+  {
+    "id": "p2",
+    "name": "UltraBook Pro 14 Laptop",
+    "price": 89999,
+    "img": "laptop1"
+  },
+  {
+    "id": "p3",
+    "name": "NoiseBloc Headphones",
+    "price": 6999,
+    "img": "headphones1"
+  },
+  {
+    "id": "p4",
+    "name": "SmartFit Watch",
+    "price": 4499,
+    "img": "watch1"
+  },
+  {
+    "id": "p5",
+    "name": "VisionTab 10 Tablet",
+    "price": 22499,
+    "img": "tablet1"
+  },
+  {
+    "id": "p6",
+    "name": "ProCam DSLR Camera",
+    "price": 54999,
+    "img": "camera1"
+  },
+  {
+    "id": "p7",
+    "name": "GameBox Console",
+    "price": 34999,
+    "img": "console1"
+  },
+  {
+    "id": "p8",
+    "name": "AirBeat Earbuds",
+    "price": 3499,
+    "img": "earbuds1"
+  },
+  {
+    "id": "p9",
+    "name": "PowerHub Portable Charger",
+    "price": 2499,
+    "img": "power1"
+  },
+  {
+    "id": "p10",
+    "name": "StudioMic USB Microphone",
+    "price": 7499,
+    "img": "mic1"
+  },
+  {
+    "id": "p11",
+    "name": "4K Action Cam",
+    "price": 12499,
+    "img": "action1"
+  },
+  {
+    "id": "p12",
+    "name": "Smart Home Speaker",
+    "price": 5999,
+    "img": "speaker1"
+  }
+]
